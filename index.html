@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Meridian | Business Development for Energy & Natural Resources</title>
+  <meta name="description" content="McKinsey & JP Morgan-caliber business development consulting for upstream oil & gas, energy, and mining companies — built for organizations with limited budgets. Access Fortune 500 strategy at startup-friendly rates." />
+  <meta name="keywords" content="business development consulting, oil and gas, upstream, energy, mining, natural resources, limited budget, strategy, market entry" />
+  <meta property="og:title" content="Apex Meridian | BD Consulting for Energy & Natural Resources" />
+  <meta property="og:description" content="Enterprise-grade business development strategy for upstream oil & gas, energy, and mining — priced for lean teams." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="20,2 38,34 2,34" fill="none" stroke="url(#logoGrad)" stroke-width="2.5"/>
+            <polygon points="20,10 30,28 10,28" fill="url(#logoGrad)" opacity="0.3"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#D4A853"/>
+                <stop offset="100%" stop-color="#F0C878"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">APEX <span class="logo-accent">MERIDIAN</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+        <li><a href="#industries" class="nav-link" id="nav-industries">Industries</a></li>
+        <li><a href="#how-it-works" class="nav-link" id="nav-how">How It Works</a></li>
+        <li><a href="#pricing" class="nav-link" id="nav-pricing">Pricing</a></li>
+        <li><a href="#testimonials" class="nav-link" id="nav-testimonials">Results</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#signup" class="btn btn-primary" id="nav-cta-btn">Get Started Free</a>
+      </div>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home" role="banner">
+    <div class="hero-bg">
+      <img src="hero_bg.png" alt="Offshore oil platform at sunset" class="hero-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="hero-particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        McKinsey · JP Morgan Caliber Strategy
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Enterprise Business Development<br/>
+        <span class="gradient-text">Built for Lean Energy Teams</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Access Fortune 500–grade business development strategy for your upstream oil &amp; gas, energy, or mining operations — without the Fortune 500 consulting bill. We deliver results-driven BD frameworks that punch above your budget.
+      </p>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="340">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Deals Facilitated</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="92">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Client Retention Rate</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-prefix">$</span><span class="stat-number" data-target="4">0</span><span class="stat-suffix">B+</span>
+          <span class="stat-label">Value Created</span>
+        </div>
+      </div>
+      <div class="hero-ctas" id="hero-ctas">
+        <a href="#signup" class="btn btn-primary btn-lg" id="hero-cta-primary">
+          Start Your Free Assessment
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        </a>
+        <a href="#how-it-works" class="btn btn-ghost btn-lg" id="hero-cta-secondary">
+          <svg class="btn-icon-left" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg>
+          See How It Works
+        </a>
+      </div>
+      <p class="hero-disclaimer">No long-term contracts · Cancel anytime · First strategy session free</p>
+    </div>
+    <div class="hero-scroll" id="hero-scroll">
+      <div class="scroll-indicator"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section class="trust-bar" id="trust-bar" aria-label="Trusted by industry leaders">
+    <div class="trust-container">
+      <span class="trust-label">Trusted Across the Industry</span>
+      <div class="trust-logos">
+        <div class="trust-logo-item">
+          <svg viewBox="0 0 120 40" class="trust-svg"><text x="10" y="28" font-family="Inter" font-weight="700" font-size="16" fill="#8899aa">PETROVEX</text></svg>
+        </div>
+        <div class="trust-logo-item">
+          <svg viewBox="0 0 120 40" class="trust-svg"><text x="10" y="28" font-family="Inter" font-weight="700" font-size="16" fill="#8899aa">GOLDFIELD</text></svg>
+        </div>
+        <div class="trust-logo-item">
+          <svg viewBox="0 0 120 40" class="trust-svg"><text x="5" y="28" font-family="Inter" font-weight="700" font-size="16" fill="#8899aa">DRILLCORE</text></svg>
+        </div>
+        <div class="trust-logo-item">
+          <svg viewBox="0 0 120 40" class="trust-svg"><text x="5" y="28" font-family="Inter" font-weight="700" font-size="16" fill="#8899aa">NEXAFUELS</text></svg>
+        </div>
+        <div class="trust-logo-item">
+          <svg viewBox="0 0 120 40" class="trust-svg"><text x="10" y="28" font-family="Inter" font-weight="700" font-size="16" fill="#8899aa">OREBRIDGE</text></svg>
+        </div>
+        <div class="trust-logo-item">
+          <svg viewBox="0 0 120 40" class="trust-svg"><text x="10" y="28" font-family="Inter" font-weight="700" font-size="16" fill="#8899aa">STRIKEPEAK</text></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM / VALUE PROP ===== -->
+  <section class="value-prop section-padding" id="value-section">
+    <div class="container">
+      <div class="value-grid">
+        <div class="value-left" id="value-left">
+          <div class="section-label">The Industry Problem</div>
+          <h2 class="section-title">World-Class BD Strategy Shouldn't Require a World-Class Budget</h2>
+          <p class="section-body">Smaller operators in upstream oil &amp; gas, energy, and mining are routinely outmaneuvered in deals, partnerships, and licensing rounds — not because of inferior assets, but because they lack the strategic firepower of larger players.</p>
+          <ul class="value-list" id="value-list">
+            <li class="value-list-item">
+              <span class="list-icon">✗</span>
+              <div>
+                <strong>Legacy consultancies charge $50K–$500K+</strong> for engagements that leave junior companies behind
+              </div>
+            </li>
+            <li class="value-list-item">
+              <span class="list-icon">✗</span>
+              <div>
+                <strong>Generalist advisors miss sector nuances</strong> — from PSC structures to royalty negotiations
+              </div>
+            </li>
+            <li class="value-list-item">
+              <span class="list-icon">✗</span>
+              <div>
+                <strong>Fragmented deal pipelines</strong> mean missed JV, farm-in, and offtake opportunities
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="value-right" id="value-right">
+          <div class="solution-card">
+            <div class="solution-icon">⚡</div>
+            <h3>The Apex Meridian Difference</h3>
+            <p>We bring the rigour of McKinsey and the deal intelligence of JP Morgan — packaged into affordable, modular engagements designed specifically for lean energy teams.</p>
+            <div class="solution-features">
+              <div class="sol-feature">
+                <span class="sol-check">✓</span>
+                <span>Sector-native advisors with 15+ years in E&amp;P, mining, and renewable energy</span>
+              </div>
+              <div class="sol-feature">
+                <span class="sol-check">✓</span>
+                <span>Structured BD playbooks tailored to your asset base and growth stage</span>
+              </div>
+              <div class="sol-feature">
+                <span class="sol-check">✓</span>
+                <span>Access to live deal flow networks across Africa, Middle East, and Americas</span>
+              </div>
+              <div class="sol-feature">
+                <span class="sol-check">✓</span>
+                <span>Transparent, subscription-based pricing from $1,200/month</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section-padding" id="services" aria-label="Our services">
+    <div class="services-bg-img">
+      <img src="services_bg.png" alt="" aria-hidden="true" />
+      <div class="services-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-header" id="services-header">
+        <div class="section-label">What We Deliver</div>
+        <h2 class="section-title">BD Services Built for the Energy Sector</h2>
+        <p class="section-subtitle">Every engagement is rooted in deep sector knowledge, quantitative rigour, and a relentless focus on commercial outcomes.</p>
+      </div>
+      <div class="services-grid" id="services-grid">
+
+        <div class="service-card" id="service-market-entry">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" stroke="url(#sg1)" stroke-width="2"/>
+              <path d="M24 8v16l10 6" stroke="url(#sg1)" stroke-width="2.5" stroke-linecap="round"/>
+              <defs><linearGradient id="sg1" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#D4A853"/><stop offset="1" stop-color="#F0C878"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-title">Market Entry Strategy</h3>
+          <p class="service-desc">Country and basin-level market assessment, regulatory mapping, and go-to-market execution plans for upstream entry into new jurisdictions.</p>
+          <ul class="service-bullets">
+            <li>Country risk &amp; fiscal regime analysis</li>
+            <li>Licensing round strategy &amp; bid preparation</li>
+            <li>Government &amp; NOC engagement playbooks</li>
+          </ul>
+          <a href="#signup" class="service-link" id="service-link-market">Learn More →</a>
+        </div>
+
+        <div class="service-card featured" id="service-deals">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="14" width="36" height="26" rx="3" stroke="url(#sg2)" stroke-width="2"/>
+              <path d="M6 22h36M18 14V8M30 14V8" stroke="url(#sg2)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="16" cy="32" r="3" fill="url(#sg2)"/>
+              <circle cx="32" cy="32" r="3" fill="url(#sg2)"/>
+              <defs><linearGradient id="sg2" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#D4A853"/><stop offset="1" stop-color="#F0C878"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-title">Deal Origination &amp; JV Advisory</h3>
+          <p class="service-desc">Farm-in/farm-out deal structuring, joint venture formation, and strategic partnership origination across E&amp;P, mining, and energy assets.</p>
+          <ul class="service-bullets">
+            <li>Curated deal flow &amp; counterparty matching</li>
+            <li>Term sheet structuring &amp; NDA management</li>
+            <li>Due diligence coordination &amp; closing support</li>
+          </ul>
+          <a href="#signup" class="service-link" id="service-link-deal">Learn More →</a>
+        </div>
+
+        <div class="service-card" id="service-pipeline">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 36V28a4 4 0 014-4h6V16a4 4 0 014-4h8a4 4 0 014 4v8h6a4 4 0 014 4v8" stroke="url(#sg3)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="40" r="4" stroke="url(#sg3)" stroke-width="2"/>
+              <defs><linearGradient id="sg3" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#D4A853"/><stop offset="1" stop-color="#F0C878"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-title">BD Pipeline Development</h3>
+          <p class="service-desc">Build a structured, repeatable business development pipeline — from prospecting and stakeholder mapping to pipeline CRM setup and reporting dashboards.</p>
+          <ul class="service-bullets">
+            <li>Prospect identification &amp; outreach strategy</li>
+            <li>CRM &amp; pipeline tooling setup</li>
+            <li>Monthly BD performance reporting</li>
+          </ul>
+          <a href="#signup" class="service-link" id="service-link-pipeline">Learn More →</a>
+        </div>
+
+        <div class="service-card" id="service-fundraising">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6v36M14 18h20M10 26h28" stroke="url(#sg4)" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="20" stroke="url(#sg4)" stroke-width="2" opacity="0.3"/>
+              <defs><linearGradient id="sg4" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#D4A853"/><stop offset="1" stop-color="#F0C878"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-title">Capital Raising &amp; Investor Access</h3>
+          <p class="service-desc">Equity storytelling, investor deck preparation, and targeted introductions to energy-focused PE, family offices, and development finance institutions.</p>
+          <ul class="service-bullets">
+            <li>Investor-ready pitch deck creation</li>
+            <li>DFI &amp; development bank introductions</li>
+            <li>Strategic investor matching</li>
+          </ul>
+          <a href="#signup" class="service-link" id="service-link-fundraising">Learn More →</a>
+        </div>
+
+        <div class="service-card" id="service-commercial">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 40V20l16-16 16 16v20H30V28H18v12H8z" stroke="url(#sg5)" stroke-width="2" stroke-linejoin="round"/>
+              <defs><linearGradient id="sg5" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#D4A853"/><stop offset="1" stop-color="#F0C878"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-title">Commercial &amp; Offtake Strategy</h3>
+          <p class="service-desc">Offtake agreement negotiation, commodity marketing strategy, and commercial framework design for oil, gas, minerals, and power purchase agreements.</p>
+          <ul class="service-bullets">
+            <li>Offtake negotiation &amp; counterparty analysis</li>
+            <li>Commodity marketing strategy</li>
+            <li>PPA &amp; gas sales agreement advisory</li>
+          </ul>
+          <a href="#signup" class="service-link" id="service-link-commercial">Learn More →</a>
+        </div>
+
+        <div class="service-card" id="service-strategy">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="14" height="14" rx="2" stroke="url(#sg6)" stroke-width="2"/>
+              <rect x="26" y="8" width="14" height="14" rx="2" stroke="url(#sg6)" stroke-width="2"/>
+              <rect x="8" y="26" width="14" height="14" rx="2" stroke="url(#sg6)" stroke-width="2"/>
+              <rect x="26" y="26" width="14" height="14" rx="2" stroke="url(#sg6)" stroke-width="2" opacity="0.5"/>
+              <path d="M22 15h4M15 22v4M33 22v4" stroke="url(#sg6)" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="sg6" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#D4A853"/><stop offset="1" stop-color="#F0C878"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3 class="service-title">Growth &amp; Corporate Strategy</h3>
+          <p class="service-desc">Corporate strategy refresh, portfolio optimization, and M&amp;A target identification for junior-to-mid-size operators seeking transformational growth.</p>
+          <ul class="service-bullets">
+            <li>Strategic planning facilitation</li>
+            <li>Portfolio rationalization &amp; M&amp;A screening</li>
+            <li>Competitive intelligence reports</li>
+          </ul>
+          <a href="#signup" class="service-link" id="service-link-strategy">Learn More →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDUSTRIES ===== -->
+  <section class="industries section-padding" id="industries" aria-label="Industries we serve">
+    <div class="container">
+      <div class="section-header" id="industries-header">
+        <div class="section-label">Our Focus</div>
+        <h2 class="section-title">Deep Expertise Across Natural Resources</h2>
+        <p class="section-subtitle">We don't spread ourselves thin. Our advisors have spent careers inside the industries they now advise.</p>
+      </div>
+      <div class="industries-grid" id="industries-grid">
+        <div class="industry-card" id="industry-oilgas">
+          <div class="industry-number">01</div>
+          <div class="industry-icon">🛢️</div>
+          <h3>Upstream Oil &amp; Gas</h3>
+          <p>Exploration, appraisal, and development — from seismic acquisition through to first oil. We know PSCs, concession agreements, and operator/non-operator dynamics intimately.</p>
+          <div class="industry-tags">
+            <span class="tag">E&amp;P</span>
+            <span class="tag">Deepwater</span>
+            <span class="tag">Unconventional</span>
+            <span class="tag">LNG</span>
+          </div>
+        </div>
+        <div class="industry-card" id="industry-energy">
+          <div class="industry-number">02</div>
+          <div class="industry-icon">⚡</div>
+          <h3>Energy &amp; Power</h3>
+          <p>Renewable energy project development, independent power producers, energy transition financing, and utility-scale infrastructure across emerging and frontier markets.</p>
+          <div class="industry-tags">
+            <span class="tag">Solar</span>
+            <span class="tag">Wind</span>
+            <span class="tag">Hydro</span>
+            <span class="tag">IPP</span>
+          </div>
+        </div>
+        <div class="industry-card" id="industry-mining">
+          <div class="industry-number">03</div>
+          <div class="industry-icon">⛏️</div>
+          <h3>Mining &amp; Minerals</h3>
+          <p>Gold, copper, lithium, and critical minerals — from exploration licensing through to offtake structuring. We understand mining codes, royalty regimes, and streaming arrangements.</p>
+          <div class="industry-tags">
+            <span class="tag">Gold</span>
+            <span class="tag">Copper</span>
+            <span class="tag">Lithium</span>
+            <span class="tag">Critical Minerals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works section-padding" id="how-it-works">
+    <div class="container">
+      <div class="section-header" id="how-header">
+        <div class="section-label">Simple Process</div>
+        <h2 class="section-title">From Sign-Up to Results in 72 Hours</h2>
+        <p class="section-subtitle">We've built a frictionless onboarding process so you spend less time in meetings and more time closing deals.</p>
+      </div>
+      <div class="steps-container" id="steps-container">
+        <div class="step" id="step-1">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Free Strategy Assessment</h3>
+            <p>Complete a 10-minute online intake about your company, asset base, and BD goals. We assign a sector specialist within 24 hours for your no-cost discovery call.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-2">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Customized BD Playbook</h3>
+            <p>Your assigned advisor builds a bespoke BD playbook — priority deal opportunities, target counterparties, and a 90-day action plan — within 72 hours of onboarding.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-3">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Activate Your Deal Pipeline</h3>
+            <p>We begin outreach, warm introductions, and structured BD execution on your behalf — providing weekly progress reports and live deal status updates.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step-4">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Close Deals &amp; Scale</h3>
+            <p>As deals progress through your pipeline, we support negotiation, due diligence, and advisory through signing — then scale the program with you as your business grows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing section-padding" id="pricing" aria-label="Pricing plans">
+    <div class="container">
+      <div class="section-header" id="pricing-header">
+        <div class="section-label">Transparent Pricing</div>
+        <h2 class="section-title">Plans Built for Every Stage of Growth</h2>
+        <p class="section-subtitle">No hidden fees, no surprise invoices. Choose a plan that matches your budget and ambition.</p>
+      </div>
+      <div class="pricing-toggle" id="pricing-toggle">
+        <button class="toggle-btn active" id="toggle-monthly">Monthly</button>
+        <button class="toggle-btn" id="toggle-annual">Annual <span class="discount-badge">Save 20%</span></button>
+      </div>
+      <div class="pricing-grid" id="pricing-grid">
+
+        <div class="pricing-card" id="plan-essential">
+          <div class="plan-header">
+            <div class="plan-name">Essentials</div>
+            <div class="plan-desc">For early-stage operators taking their first BD steps</div>
+            <div class="plan-price">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="1200" data-annual="960">1,200</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span class="feat-check">✓</span> 1 dedicated sector advisor</li>
+            <li><span class="feat-check">✓</span> Monthly BD strategy sessions (2×)</li>
+            <li><span class="feat-check">✓</span> Customized BD playbook</li>
+            <li><span class="feat-check">✓</span> Deal opportunity alerts</li>
+            <li><span class="feat-check">✓</span> Market intelligence reports</li>
+            <li><span class="feat-muted">—</span> Active deal origination</li>
+            <li><span class="feat-muted">—</span> Investor network access</li>
+            <li><span class="feat-muted">—</span> Regulatory representation</li>
+          </ul>
+          <a href="#signup" class="btn btn-outline btn-block" id="btn-essential">Get Started</a>
+        </div>
+
+        <div class="pricing-card popular" id="plan-growth">
+          <div class="popular-badge">Most Chosen</div>
+          <div class="plan-header">
+            <div class="plan-name">Growth</div>
+            <div class="plan-desc">For operators actively pursuing deals and partnerships</div>
+            <div class="plan-price">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="3500" data-annual="2800">3,500</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span class="feat-check">✓</span> 2 dedicated advisors (sector + finance)</li>
+            <li><span class="feat-check">✓</span> Weekly BD strategy sessions</li>
+            <li><span class="feat-check">✓</span> Full BD pipeline setup &amp; management</li>
+            <li><span class="feat-check">✓</span> Active deal origination &amp; outreach</li>
+            <li><span class="feat-check">✓</span> JV &amp; farm-out term sheet support</li>
+            <li><span class="feat-check">✓</span> Investor network access</li>
+            <li><span class="feat-check">✓</span> Quarterly competitive intelligence</li>
+            <li><span class="feat-muted">—</span> On-site regulatory representation</li>
+          </ul>
+          <a href="#signup" class="btn btn-primary btn-block" id="btn-growth">Get Started</a>
+        </div>
+
+        <div class="pricing-card" id="plan-enterprise">
+          <div class="plan-header">
+            <div class="plan-name">Enterprise</div>
+            <div class="plan-desc">Full-embedded BD function for serious operators</div>
+            <div class="plan-price">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="8500" data-annual="6800">8,500</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span class="feat-check">✓</span> Dedicated 3-person advisory team</li>
+            <li><span class="feat-check">✓</span> Unlimited advisory access (async + sync)</li>
+            <li><span class="feat-check">✓</span> Full-cycle deal management</li>
+            <li><span class="feat-check">✓</span> M&amp;A screening &amp; advisory</li>
+            <li><span class="feat-check">✓</span> Capital raising support</li>
+            <li><span class="feat-check">✓</span> Government &amp; NOC relationship management</li>
+            <li><span class="feat-check">✓</span> On-site regulatory representation</li>
+            <li><span class="feat-check">✓</span> Board-level strategy sessions (quarterly)</li>
+          </ul>
+          <a href="#signup" class="btn btn-outline btn-block" id="btn-enterprise">Contact Us</a>
+        </div>
+
+      </div>
+      <p class="pricing-note">All plans include a free first strategy session and 30-day satisfaction guarantee. No long-term contracts required.</p>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section-padding" id="testimonials" aria-label="Client testimonials">
+    <div class="container">
+      <div class="section-header" id="testimonials-header">
+        <div class="section-label">Proven Results</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-grid" id="testimonials-grid">
+
+        <div class="testimonial-card" id="testimonial-1">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">Apex Meridian helped us structure our first farm-out deal with a major E&amp;P company in West Africa. The deal was signed in under 90 days. Their sector expertise and network are unmatched at this price point.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" data-initials="MO">MO</div>
+            <div class="author-info">
+              <strong>Michael O.</strong>
+              <span>CEO, Frontier E&amp;P Ltd</span>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="testimonial-2">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">As a junior mining company, we couldn't afford a Big 4 advisor. Apex Meridian gave us M&amp;A-quality work on the Growth plan. We raised $12M and completed our first acquisition within 6 months.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" data-initials="SR">SR</div>
+            <div class="author-info">
+              <strong>Sarah R.</strong>
+              <span>CFO, Meridian Gold Resources</span>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="testimonial-3">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">Their government relations playbook for our PSC renewal was exceptional. The team had insight into the Ministry's priorities that would have taken us years to develop on our own. Genuinely transformational.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" data-initials="AK">AK</div>
+            <div class="author-info">
+              <strong>Amara K.</strong>
+              <span>VP Business Development, AtlanticOil GH</span>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Results bar -->
+      <div class="results-bar" id="results-bar">
+        <div class="result-item">
+          <div class="result-number">$4.2B+</div>
+          <div class="result-label">Total deal value facilitated</div>
+        </div>
+        <div class="result-item">
+          <div class="result-number">340+</div>
+          <div class="result-label">Partnerships &amp; JVs structured</div>
+        </div>
+        <div class="result-item">
+          <div class="result-number">28</div>
+          <div class="result-label">Countries served</div>
+        </div>
+        <div class="result-item">
+          <div class="result-number">3x</div>
+          <div class="result-label">Average BD pipeline growth</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SIGNUP SECTION ===== -->
+  <section class="signup section-padding" id="signup" aria-label="Sign up for Apex Meridian">
+    <div class="container">
+      <div class="signup-grid">
+        <div class="signup-left" id="signup-left">
+          <div class="section-label">Get Started Today</div>
+          <h2 class="section-title">Start Your Free Strategy Assessment</h2>
+          <p>Tell us about your company in 60 seconds. We'll match you with a sector specialist and schedule your no-cost discovery call within 24 hours.</p>
+          <div class="signup-guarantees">
+            <div class="guarantee-item">
+              <span class="g-icon">🔒</span>
+              <span>100% confidential — NDA available on request</span>
+            </div>
+            <div class="guarantee-item">
+              <span class="g-icon">🚫</span>
+              <span>No credit card required to start</span>
+            </div>
+            <div class="guarantee-item">
+              <span class="g-icon">📞</span>
+              <span>Response within 24 business hours</span>
+            </div>
+          </div>
+        </div>
+        <div class="signup-right" id="signup-right">
+          <form class="signup-form" id="signup-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="input-first-name">First Name *</label>
+                <input type="text" id="input-first-name" name="firstName" placeholder="John" required autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="input-last-name">Last Name *</label>
+                <input type="text" id="input-last-name" name="lastName" placeholder="Smith" required autocomplete="family-name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="input-email">Work Email *</label>
+              <input type="email" id="input-email" name="email" placeholder="john@company.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="input-company">Company Name *</label>
+              <input type="text" id="input-company" name="company" placeholder="Your Energy Company Ltd" required />
+            </div>
+            <div class="form-group">
+              <label for="input-industry">Primary Industry *</label>
+              <select id="input-industry" name="industry" required>
+                <option value="" disabled selected>Select your industry</option>
+                <option value="upstream-oilgas">Upstream Oil &amp; Gas (E&amp;P)</option>
+                <option value="midstream">Midstream Oil &amp; Gas</option>
+                <option value="oilfield-services">Oilfield Services</option>
+                <option value="mining-gold">Mining – Gold</option>
+                <option value="mining-copper">Mining – Copper / Base Metals</option>
+                <option value="mining-lithium">Mining – Lithium / Critical Minerals</option>
+                <option value="renewable-energy">Renewable Energy (Solar / Wind)</option>
+                <option value="power">Power Generation &amp; IPP</option>
+                <option value="other">Other Energy Sector</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="input-challenge">What is your biggest BD challenge right now? *</label>
+              <textarea id="input-challenge" name="challenge" rows="3" placeholder="e.g. We need to find JV partners for a deepwater block in West Africa..." required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="input-plan">Plan of interest</label>
+              <select id="input-plan" name="plan">
+                <option value="essentials">Essentials ($1,200/mo)</option>
+                <option value="growth" selected>Growth ($3,500/mo)</option>
+                <option value="enterprise">Enterprise ($8,500/mo)</option>
+                <option value="unsure">Not sure yet — help me decide</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-xl" id="form-submit-btn">
+              <span id="btn-text">Book My Free Strategy Session</span>
+              <span id="btn-loading" style="display:none">⏳ Submitting...</span>
+            </button>
+            <p class="form-disclaimer">By submitting, you agree to our <a href="#" id="link-privacy">Privacy Policy</a> and <a href="#" id="link-terms">Terms of Service</a>. We will never share your information.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq section-padding" id="faq" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="section-header" id="faq-header">
+        <div class="section-label">Common Questions</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item" id="faq-1">
+          <button class="faq-question" id="faq-btn-1" aria-expanded="false">
+            How is Apex Meridian different from a traditional consulting firm?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Unlike traditional firms that charge $50K–$500K+ per engagement, we deliver ongoing BD strategy through a subscription model. Our advisors have the same pedigree — ex-McKinsey, JP Morgan, and NOC executives — but we've eliminated the overhead of large consulting bureaucracies to pass savings directly to you.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-2">
+          <button class="faq-question" id="faq-btn-2" aria-expanded="false">
+            Do you work with companies outside of Africa and the Middle East?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes — our advisor network spans 28 countries across Africa, the Middle East, Latin America, Southeast Asia, and Central Asia. We can support market entry, deal origination, and BD strategy in virtually any hydrocarbon or mining jurisdiction globally.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-3">
+          <button class="faq-question" id="faq-btn-3" aria-expanded="false">
+            What if I'm too early-stage — can you still help?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. The Essentials plan is designed for companies at the earliest stages of BD — whether that's preparing for a licensing round, structuring your first pitch to investors, or mapping the competitive landscape in a new basin. Start small and scale up as you grow.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-4">
+          <button class="faq-question" id="faq-btn-4" aria-expanded="false">
+            How long does it take to see results?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Most clients see a materially improved deal pipeline within the first 30–60 days. Deal closings typically happen within 60–180 days depending on complexity. We set clear milestones at onboarding and report against them weekly so you always know where you stand.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-5">
+          <button class="faq-question" id="faq-btn-5" aria-expanded="false">
+            Are there long-term contracts?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. All plans are month-to-month with no minimum commitment. We win your business every month because of the value we deliver, not contractual lock-in. Annual billing is available at a 20% discount for clients who want to commit longer-term.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo footer-logo" id="footer-logo">
+              <div class="logo-icon">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="20,2 38,34 2,34" fill="none" stroke="url(#footerGrad)" stroke-width="2.5"/>
+                  <polygon points="20,10 30,28 10,28" fill="url(#footerGrad)" opacity="0.3"/>
+                  <defs>
+                    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#D4A853"/><stop offset="100%" stop-color="#F0C878"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <span class="logo-text">APEX <span class="logo-accent">MERIDIAN</span></span>
+            </a>
+            <p class="footer-tagline">Enterprise business development strategy for upstream oil &amp; gas, energy, and mining — built for lean teams with big ambitions.</p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-link" id="social-twitter" aria-label="Twitter">𝕏</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services" id="footer-link-market">Market Entry Strategy</a></li>
+              <li><a href="#services" id="footer-link-deal">Deal Origination &amp; JV</a></li>
+              <li><a href="#services" id="footer-link-pipeline">BD Pipeline Development</a></li>
+              <li><a href="#services" id="footer-link-capital">Capital Raising</a></li>
+              <li><a href="#services" id="footer-link-offtake">Offtake Strategy</a></li>
+              <li><a href="#services" id="footer-link-growth">Corporate Strategy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Industries</h4>
+            <ul>
+              <li><a href="#industries" id="footer-link-oilgas">Upstream Oil &amp; Gas</a></li>
+              <li><a href="#industries" id="footer-link-energy">Energy &amp; Power</a></li>
+              <li><a href="#industries" id="footer-link-mining">Mining &amp; Minerals</a></li>
+              <li><a href="#industries" id="footer-link-renewables">Renewable Energy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#" id="footer-link-about">About Us</a></li>
+              <li><a href="#" id="footer-link-advisors">Our Advisors</a></li>
+              <li><a href="#testimonials" id="footer-link-results">Results</a></li>
+              <li><a href="#faq" id="footer-link-faq">FAQ</a></li>
+              <li><a href="#" id="footer-link-blog">Insights &amp; Reports</a></li>
+              <li><a href="#signup" id="footer-link-contact">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Apex Meridian Advisory Ltd. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" id="footer-link-privacy">Privacy Policy</a>
+          <a href="#" id="footer-link-terms-footer">Terms of Service</a>
+          <a href="#" id="footer-link-cookies">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" style="display:none">
+    <div class="modal-card" id="modal-card">
+      <div class="modal-icon">✅</div>
+      <h3 id="modal-title">You're In!</h3>
+      <p>Thanks for reaching out. A sector specialist will contact you within <strong>24 business hours</strong> to schedule your free strategy session.</p>
+      <button class="btn btn-primary" id="modal-close-btn">Close</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
